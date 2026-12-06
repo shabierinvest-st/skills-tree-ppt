@@ -1,0 +1,9 @@
+{
+  "name": "tree-presentation",
+  "version": "1.0.0",
+  "description": "Turn a strategy, plan or proposal into one offline HTML page that the reader clicks through as a growing tree, with a tab per main branch.",
+  "author": { "name": "YOUR-GITHUB-NAME", "url": "https://github.com/YOUR-GITHUB-NAME" },
+  "homepage": "https://github.com/YOUR-GITHUB-NAME/tree-presentation",
+  "license": "MIT",
+  "keywords": ["presentation", "tree", "strategy", "html", "mind-map"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "tree-presentation",
+  "description": "A Claude skill that builds clickable tree presentations",
+  "owner": { "name": "YOUR-GITHUB-NAME" },
+  "plugins": [
+    {
+      "name": "tree-presentation",
+      "source": "./",
+      "description": "Turn a strategy, plan or proposal into one offline HTML page that the reader clicks through as a growing tree, with a tab per main branch."
+    }
+  ]
+}
