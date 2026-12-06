@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.claude/
+# Your own trees and builds stay out of the repo unless you add them on purpose
+/my-trees/
+dist/
