@@ -1,0 +1,208 @@
+{
+  "lang": "sv",
+  "title": "Webbutik för Exempelbageriet",
+  "brand": "Exempelbageriet",
+  "subtitle": "Ska bageriet sälja på nätet, hur, och vad kan gå fel?",
+  "audience": "Underlag till styrelsen · Förslag, inget är beslutat",
+  "footer": "Påhittat exempel som visar hur en trädpresentation fungerar. Alla siffror är påhittade. Bokstäverna A–D förklaras under Källor.",
+  "root": {
+    "t": "Webbutik",
+    "w": "Ett förslag om att bageriet börjar sälja bröd och kakor på nätet, med hämtning i butiken.",
+    "y": "Fler kunder vill beställa i förväg, och butiken är full på lördagar.",
+    "tag": "förslag",
+    "kids": [
+      {
+        "t": "Målet",
+        "s": "vad vi vill uppnå",
+        "w": "Vad webbutiken ska ge bageriet.",
+        "y": "Allt annat i planen ska leda hit.",
+        "kids": [
+          {
+            "t": "Mer försäljning",
+            "s": "ca 5–10 % mer",
+            "w": "Försäljningen ska öka med ca 5–10 % på två år.",
+            "y": "Beställningar i förväg ger köp som annars inte blir av.",
+            "tag": "förslag",
+            "n": "Målet är en gissning tills vi har testat i tre månader. [[tag:hypotes]]"
+          },
+          {
+            "t": "Kortare kö",
+            "s": "lördagar",
+            "w": "Färre i kö på lördagar, eftersom fler hämtar en färdig påse.",
+            "y": "Långa köer gör att kunder går därifrån.",
+            "tag": "förslag"
+          },
+          {
+            "t": "Mindre svinn",
+            "s": "baka efter beställning",
+            "w": "Vi bakar mer efter beställning och mindre på chans.",
+            "y": "Bröd som inte säljs slängs.",
+            "tag": "hypotes"
+          }
+        ]
+      },
+      {
+        "t": "Nuläget",
+        "s": "var vi står i dag",
+        "w": "Hur bageriet säljer i dag, i siffror.",
+        "y": "Vi måste veta var vi börjar för att se om det blir bättre.",
+        "kids": [
+          {
+            "t": "Försäljning per dag",
+            "s": "lördag störst",
+            "w": "Andel av veckans försäljning per dag.",
+            "y": "Visar när trycket är som störst.",
+            "big": true,
+            "bars": {
+              "unit": " %",
+              "rows": [["Mån–tors", 38], ["Fredag", 22], ["Lördag", 31, true], ["Söndag", 9]]
+            },
+            "src": "Kassasystemet, senaste året [[B]]"
+          },
+          {
+            "t": "Kunderna",
+            "s": "vad de säger",
+            "w": "Vad kunderna svarade i en kort enkät i butiken.",
+            "y": "Kundernas egna ord väger tyngre än våra gissningar.",
+            "r": [["Svarade", "ca 120 kunder"], ["Vill beställa i förväg", "ca 6 av 10"], ["Vill ha hemleverans", "ca 2 av 10"]],
+            "src": "Egen enkät i butiken [[C]]"
+          },
+          {
+            "t": "Svinn",
+            "s": "ca 8 % av bakat",
+            "w": "Ungefär 8 % av det som bakas säljs inte.",
+            "y": "Svinnet är en kostnad som en webbutik kan minska.",
+            "src": "Bagarens uppskattning [[D]]",
+            "n": "Muntlig uppgift som inte är kontrollerad."
+          }
+        ]
+      },
+      {
+        "t": "Vägarna",
+        "s": "tre sätt att göra det",
+        "w": "Tre sätt att börja sälja på nätet. Väg 3 är vårt förslag.",
+        "y": "Styrelsen ska se alternativen, inte bara svaret.",
+        "kids": [
+          {
+            "t": "1. Färdig tjänst",
+            "s": "snabbast",
+            "w": "En färdig webbutik som vi hyr per månad.",
+            "y": "Snabbt att komma i gång och lite att sköta.",
+            "r": [["Bra", "Klar på några veckor"], ["Mindre bra", "Månadskostnad och avgift per order"], ["Tid", "ca 1 månad"]],
+            "wideLabels": true
+          },
+          {
+            "t": "2. Egen sida",
+            "s": "mest frihet",
+            "w": "En egen webbutik som en byrå bygger åt oss.",
+            "y": "Ser ut som vi vill och kan växa.",
+            "r": [["Bra", "Helt vår egen"], ["Mindre bra", "Dyrare och tar längre tid"], ["Tid", "ca 4–6 månader"]],
+            "wideLabels": true
+          },
+          {
+            "t": "3. Börja smått",
+            "s": "vårt förslag",
+            "hl": true,
+            "w": "Vi testar med en färdig tjänst i tre månader, bara för förbeställning och hämtning.",
+            "y": "Vi lär oss vad kunderna vill innan vi lägger mer.",
+            "tag": "förslag",
+            "r": [["Bra", "Liten risk, snabb lärdom"], ["Mindre bra", "Ingen hemleverans i början"], ["Tid", "ca 1 månad till start"]],
+            "wideLabels": true
+          },
+          {
+            "t": "Jämför vägarna",
+            "s": "fyra frågor",
+            "w": "Vilken väg som är bäst på vad.",
+            "y": "Ingen väg är bäst på allt.",
+            "big": true,
+            "wideLabels": true,
+            "r": [["Snabbast", "Väg 1 och 3"], ["Billigast att testa", "Väg 3"], ["Mest frihet", "Väg 2"], ["Minst risk", "Väg 3"]],
+            "n": "Väg 3 är bra på flest punkter. Det är vår bedömning. [[tag:tolkning]]"
+          }
+        ]
+      },
+      {
+        "t": "Risker",
+        "s": "det som kan gå fel",
+        "w": "Det som kan gå fel, och vad vi gör åt det.",
+        "y": "Hellre se riskerna nu än bli överraskade sen.",
+        "kids": [
+          {
+            "t": "Få beställer",
+            "s": "medel",
+            "w": "Kunderna fortsätter att köpa i butiken som förut.",
+            "y": "Då ger webbutiken bara kostnad.",
+            "r": [["Vi gör", "Skyltar i butiken och ett erbjudande första månaden"], ["Ägare", "Butikschefen"]]
+          },
+          {
+            "t": "Bageriet hinner inte",
+            "s": "medel",
+            "w": "Förbeställningar kommer på redan fulla morgnar.",
+            "y": "Stress ger fel i beställningarna.",
+            "r": [["Vi gör", "Tak för antal beställningar per dag"], ["Ägare", "Bagaren"]]
+          },
+          {
+            "t": "Kunddata",
+            "s": "låg",
+            "w": "Namn och telefonnummer måste hanteras rätt.",
+            "y": "Reglerna om personuppgifter gäller också små företag.",
+            "r": [["Vi gör", "Bara de uppgifter som behövs, och en tjänst som följer reglerna"], ["Ägare", "Ägaren"]]
+          }
+        ]
+      },
+      {
+        "t": "Plan",
+        "s": "steg för steg",
+        "w": "Tre steg. Vi går vidare bara om steget innan fungerade.",
+        "y": "Varje steg är litet, så vi kan stoppa om det inte lönar sig.",
+        "tag": "förslag",
+        "kids": [
+          {
+            "t": "Steg 1: Test",
+            "s": "tre månader",
+            "w": "Förbeställning och hämtning, med en färdig tjänst.",
+            "y": "Vi ser om kunderna vill.",
+            "l": ["Välj tjänst", "Lägg upp ca 15 varor", "Mät antal beställningar och svinn"]
+          },
+          {
+            "t": "Steg 2: Bredda",
+            "s": "om testet går bra",
+            "w": "Fler varor och beställning till fester.",
+            "y": "Större beställningar ger mer per order.",
+            "l": ["Tårtor och fikabröd till företag", "Betalning i förväg"]
+          },
+          {
+            "t": "Steg 3: Leverans",
+            "s": "kanske",
+            "w": "Hemleverans, om kunderna fortfarande vill.",
+            "y": "Bara ca 2 av 10 ville ha det, så det får vänta.",
+            "tag": "hypotes"
+          }
+        ]
+      },
+      {
+        "t": "Källor",
+        "s": "hur säkert det är",
+        "w": "Var uppgifterna kommer från och hur säkra de är.",
+        "y": "Alla ska se vad som är kontrollerat och vad som inte är det.",
+        "kids": [
+          {
+            "t": "Bokstäverna A–D",
+            "s": "från säkrast till osäkrast",
+            "w": "Så läser man bokstäverna.",
+            "y": "Man ser direkt hur säker en uppgift är.",
+            "l": ["[[A]] Myndighet, domstol eller oberoende forskning", "[[B]] Egna system och rapporter", "[[C]] Enkäter, säljare eller press", "[[D]] Muntligt, gammalt eller okontrollerat"]
+          },
+          {
+            "t": "Inte kontrollerat än",
+            "s": "två saker",
+            "hl": true,
+            "w": "Det här ska kontrolleras innan beslut.",
+            "y": "Annars bygger beslutet på gissningar.",
+            "l": ["Svinnet, ca 8 % [[D]]", "Målet om ca 5–10 % mer försäljning [[tag:hypotes]]"]
+          }
+        ]
+      }
+    ]
+  }
+}

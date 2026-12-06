@@ -1,0 +1,28 @@
+{
+  "lang": "en",
+  "title": "Moving the team to a four-day week",
+  "subtitle": "A made-up example that shows the format in English.",
+  "audience": "Discussion paper · Nothing is decided",
+  "tabs": false,
+  "theme": {"hero": "#5a4a7a", "dark": "#43365e", "deep": "#2f2545", "light": "#d6cde6", "accent": "#c2572b", "accentInk": "#9a3f1c"},
+  "root": {
+    "t": "Four-day week",
+    "w": "A proposal to try a four-day week for one team for six months.",
+    "y": "People are tired, and other firms report the same output in less time. [[tag:hypothesis]]",
+    "kids": [
+      {"t": "Why now", "s": "three reasons", "w": "What makes this the right time to try.", "y": "A test needs a reason everyone can see.",
+       "l": ["Sick days are up by about a fifth [[B]]", "Two people left last year and named workload [[D]]", "A large public trial reported steady output [[A]]"]},
+      {"t": "The test", "s": "six months", "w": "One team works four days at full pay.", "y": "Small enough to stop, long enough to learn.",
+       "kids": [
+         {"t": "What we measure", "s": "before and after", "w": "Output, sick days and how people feel.", "y": "Without a baseline the test proves nothing.",
+          "r": [["Output", "Tickets closed per week"], ["Health", "Sick days per month"], ["Mood", "Short survey every month"]]},
+         {"t": "When we stop", "s": "clear limits", "w": "We stop early if output falls by more than about a tenth.", "y": "Everyone should know the rules up front.", "tag": "proposal"}
+       ]},
+      {"t": "Risks", "s": "two big ones", "w": "What could go wrong.", "y": "Better to see it now.",
+       "kids": [
+         {"t": "Customers wait", "w": "Customers cannot reach us on the fifth day.", "y": "That costs trust.", "r": [["We do", "A rota so someone always answers"]]},
+         {"t": "Other teams", "w": "Other teams feel it is unfair.", "y": "That can split the company.", "r": [["We do", "Share results openly and plan the next team"]]}
+       ]}
+    ]
+  }
+}
